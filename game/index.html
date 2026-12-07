@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lantern Cup — Ember Foxes vs Tide Herons</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #0b1026;
+    color: #eef2ff;
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+  }
+  h1 {
+    margin: 0;
+    font-size: 26px;
+    letter-spacing: 0.04em;
+    color: #ffd23f;
+  }
+  p {
+    margin: 0;
+    font-size: 14px;
+    color: #aab4d4;
+  }
+  canvas {
+    display: block;
+    width: min(1024px, 96vw);
+    height: auto;
+    border: 2px solid #2a3557;
+    border-radius: 10px;
+    background: #379245;
+    box-shadow: 0 12px 48px rgba(0, 0, 0, 0.55);
+  }
+  .hint {
+    font-size: 13px;
+    color: #8b96b8;
+  }
+</style>
+</head>
+<body>
+  <h1 id="title">Lantern Cup</h1>
+  <p id="subtitle">Five-a-side under the lights.</p>
+  <canvas id="game" width="1024" height="720"></canvas>
+  <p class="hint">WASD / arrows move &middot; Space shoot &middot; X pass &middot; Tab switch player &middot; Shift sprint &middot; R restart &middot; M mute</p>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
